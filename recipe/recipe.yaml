@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: alibabacloud-credentials
-  version: "1.0.12"
+  version: "1.0.13"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name | replace('-', '_') }}-${{ version }}.tar.gz
-  sha256: 87da41ea3ffb146b44d999c62c160c2b96b0c30275ae35205bcdfe79ba0c4119
+  sha256: 09ca3b2902ce139aaee7ac95b913490cb64aed39b639e86f5f020bce9de9269a
 
 build:
   number: 0
